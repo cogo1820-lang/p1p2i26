@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Illustration of roofing workers installing shingles on a house roof">
+<defs>
+<linearGradient id="wsky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#bfe0dd"/><stop offset="0.55" stop-color="#e6efdc"/><stop offset="1" stop-color="#f7f1e5"/>
+</linearGradient>
+<pattern id="wshingle" width="36" height="19" patternUnits="userSpaceOnUse"><rect width="36" height="19" fill="#3a4249"/><path d="M0,19 H36 M0,9.5 H36 M10,0 V9.5 M27,9.5 V19" stroke="#2b3238" stroke-width="2"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="url(#wsky)"/>
+<circle cx="148" cy="118" r="66" fill="#f2c14e" opacity="0.32"/>
+<circle cx="148" cy="118" r="45" fill="#f2c14e"/>
+<g fill="#ffffff" opacity="0.92">
+<ellipse cx="420" cy="104" rx="86" ry="26"/><ellipse cx="478" cy="88" rx="58" ry="21"/><ellipse cx="364" cy="90" rx="48" ry="18"/>
+<ellipse cx="920" cy="76" rx="70" ry="22"/><ellipse cx="972" cy="62" rx="46" ry="17"/>
+<ellipse cx="1360" cy="128" rx="96" ry="28"/><ellipse cx="1426" cy="110" rx="60" ry="22"/><ellipse cx="1296" cy="112" rx="52" ry="19"/>
+</g>
+<g fill="none" stroke="#5c7a76" stroke-width="4" stroke-linecap="round" opacity="0.7">
+<path d="M640,150 q14,-12 28,0 q14,-12 28,0"/>
+<path d="M1120,196 q12,-10 24,0 q12,-10 24,0"/>
+</g>
+<polygon points="0,640 190,500 380,640 590,478 800,640 1020,512 1240,640 1430,528 1600,620 1600,720 0,720" fill="#7fb3ad" opacity="0.45"/>
+<g fill="#2e7d46">
+<polygon points="620,716 652,622 684,716"/><polygon points="676,718 702,640 728,718"/>
+<polygon points="1252,720 1290,606 1328,720"/><polygon points="1320,722 1352,626 1384,722"/>
+<polygon points="1460,722 1502,596 1544,722"/><polygon points="1536,724 1568,634 1600,724"/>
+</g>
+<rect x="0" y="716" width="1600" height="184" fill="#74a45a"/>
+<g fill="#ffffff" opacity="0.06">
+<rect x="200" y="716" width="200" height="184"/><rect x="600" y="716" width="200" height="184"/>
+<rect x="1000" y="716" width="200" height="184"/><rect x="1400" y="716" width="200" height="184"/>
+</g>
+<!-- fence running off to the right, behind the services panel -->
+<g stroke="#a98a5f" stroke-width="7" stroke-linecap="round">
+<line x1="560" y1="742" x2="1600" y2="742"/>
+<line x1="560" y1="774" x2="1600" y2="774"/>
+</g>
+<g fill="#b99a6b">
+<rect x="600" y="718" width="14" height="84" rx="3"/><rect x="800" y="718" width="14" height="84" rx="3"/>
+<rect x="1000" y="718" width="14" height="84" rx="3"/><rect x="1200" y="718" width="14" height="84" rx="3"/>
+<rect x="1400" y="718" width="14" height="84" rx="3"/>
+</g>
+<!-- house, kept on the left so the services column doesn't cover it -->
+<polygon points="238,900 268,762 316,762 372,900" fill="#d8cfb8"/>
+<rect x="85" y="565" width="310" height="197" fill="#f0e6d2"/>
+<rect x="85" y="565" width="310" height="10" fill="#e2d4b8"/>
+<rect x="243" y="642" width="56" height="120" fill="#1f5f6b" rx="3" stroke="#17303a" stroke-width="3"/>
+<rect x="255" y="654" width="32" height="32" fill="#2c4f63" stroke="#f7f0dd" stroke-width="3"/>
+<circle cx="288" cy="712" r="4" fill="#e8d98a"/>
+<rect x="118" y="622" width="62" height="60" fill="#2c4f63" stroke="#f7f0dd" stroke-width="5"/>
+<line x1="149" y1="624" x2="149" y2="680" stroke="#f7f0dd" stroke-width="3"/><line x1="120" y1="652" x2="178" y2="652" stroke="#f7f0dd" stroke-width="3"/>
+<rect x="322" y="622" width="56" height="60" fill="#2c4f63" stroke="#f7f0dd" stroke-width="5"/>
+<line x1="350" y1="624" x2="350" y2="680" stroke="#f7f0dd" stroke-width="3"/><line x1="324" y1="652" x2="376" y2="652" stroke="#f7f0dd" stroke-width="3"/>
+<polygon points="45,580 240,355 435,580" fill="url(#wshingle)" stroke="#232a30" stroke-width="5" stroke-linejoin="round"/>
+<line x1="228" y1="361" x2="252" y2="361" stroke="#232a30" stroke-width="8" stroke-linecap="round"/>
+<!-- fresh shingle course being laid on the left (ladder) slope -->
+<polygon points="168,438 72,548 90,572 186,462" fill="#46525c" opacity="0.85"/>
+<line x1="176" y1="450" x2="80" y2="560" stroke="#2b3238" stroke-width="3"/>
+<line x1="186" y1="462" x2="90" y2="572" stroke="#2b3238" stroke-width="3"/>
+<!-- worker carrying a shingle bundle, upper left slope near the ladder -->
+<g transform="translate(158,488) rotate(-16) scale(0.92)">
+<polygon points="-12,-46 -3,-46 -2,0 -12,0" fill="#2e4a5a"/>
+<polygon points="3,-46 12,-46 14,0 4,0" fill="#27404e"/>
+<rect x="-15" y="-7" width="16" height="7" rx="2" fill="#3a2c20"/>
+<rect x="2" y="-7" width="16" height="7" rx="2" fill="#3a2c20"/>
+<polygon points="-15,-46 15,-46 13,-80 -13,-80" fill="#e8722a"/>
+<path d="M-13,-76 L-22,-56 L-14,-48" fill="none" stroke="#d98d5f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13,-76 L22,-56 L14,-48" fill="none" stroke="#d98d5f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-21" y="-64" width="42" height="17" rx="2" fill="#3a4249" stroke="#232a30" stroke-width="2.5"/>
+<line x1="-21" y1="-55" x2="21" y2="-55" stroke="#2b3238" stroke-width="2.5"/>
+<circle cx="0" cy="-92" r="11" fill="#e8b08a"/>
+<path d="M-12,-94 A12,12 0 0 1 12,-94 Z" fill="#f2c14e"/>
+<rect x="-15" y="-96" width="30" height="5" rx="2.5" fill="#e0aa35"/>
+</g>
+<!-- worker kneeling, nailing shingles, lower left slope by the ladder -->
+<g transform="translate(94,540) rotate(-16) scale(-0.88,0.88)">
+<rect x="-20" y="-9" width="28" height="9" rx="3" fill="#2e4a5a"/>
+<rect x="-26" y="-9" width="10" height="7" rx="2" fill="#3a2c20"/>
+<polygon points="-2,-36 12,-34 20,-4 8,-2" fill="#27404e"/>
+<rect x="6" y="-7" width="17" height="7" rx="2" fill="#3a2c20"/>
+<polygon points="-12,-34 12,-32 6,-66 -16,-62" fill="#e8722a"/>
+<path d="M4,-60 L24,-34 L30,-14" fill="none" stroke="#c97e52" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-14,-58 L-24,-34 L-18,-12" fill="none" stroke="#c97e52" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="30" y1="-14" x2="40" y2="-2" stroke="#8a5a33" stroke-width="5" stroke-linecap="round"/>
+<rect x="34" y="-10" width="15" height="8" rx="2" fill="#5c6f6a" transform="rotate(50 41 -6)"/>
+<circle cx="-8" cy="-76" r="11" fill="#a96b42"/>
+<path d="M-20,-78 A12,12 0 0 1 4,-78 Z" fill="#f7f1e5"/>
+<rect x="-23" y="-80" width="30" height="5" rx="2.5" fill="#ddd2bd"/>
+</g>
+<!-- ladder leaning to the left eave -->
+<g stroke="#8a97a3" stroke-linecap="round">
+<line x1="18" y1="806" x2="82" y2="566" stroke-width="7"/>
+<line x1="54" y1="806" x2="118" y2="566" stroke-width="7"/>
+<line x1="31" y1="758" x2="67" y2="758" stroke-width="5"/>
+<line x1="44" y1="710" x2="80" y2="710" stroke-width="5"/>
+<line x1="57" y1="662" x2="93" y2="662" stroke-width="5"/>
+<line x1="70" y1="614" x2="106" y2="614" stroke-width="5"/>
+</g>
+<!-- shingle bundles + toolbox + cone in the front yard -->
+<g>
+<rect x="392" y="800" width="92" height="16" rx="2" fill="#3a4249" stroke="#232a30" stroke-width="2.5"/>
+<rect x="396" y="784" width="92" height="16" rx="2" fill="#46525c" stroke="#232a30" stroke-width="2.5"/>
+<rect x="432" y="784" width="14" height="32" fill="#d84a2b"/>
+<rect x="118" y="806" width="54" height="24" rx="3" fill="#b3402a" stroke="#7e2c1b" stroke-width="2.5"/>
+<path d="M132,806 v-8 a13,8 0 0 1 26,0 v8" fill="none" stroke="#7e2c1b" stroke-width="4"/>
+<polygon points="508,836 524,796 540,836" fill="#e8722a"/>
+<rect x="515" y="815" width="18" height="7" fill="#f7f1e5"/>
+<rect x="502" y="836" width="44" height="6" rx="2" fill="#c85a1e"/>
+</g>
+<circle cx="102" cy="756" r="21" fill="#2e7d46"/><circle cx="126" cy="761" r="15" fill="#359152"/>
+<circle cx="382" cy="756" r="20" fill="#2e7d46"/><circle cx="360" cy="761" r="14" fill="#359152"/>
+</svg>

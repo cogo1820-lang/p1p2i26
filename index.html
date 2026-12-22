@@ -1,0 +1,338 @@
+<!doctype html>
+<!--
+  Summit Roofing Co. — static GitHub export
+
+  This is a static export of the Muse landing page. It has no server/backend:
+  the inquiry form below cannot save submissions to the Muse backend (or
+  anywhere else). On submit it validates the fields, shows a confirmation,
+  and prepares a mailto: email draft instead. See README.md and script.js
+  (INQUIRY_EMAIL) for how to wire it to a real inbox or form endpoint.
+
+  Placeholder business details (name, phone, service area) and the sample
+  testimonials should be replaced with real ones before using this publicly.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Summit Roofing Co. — roof replacement, repair, inspection, gutters, and storm damage help in the Denver metro & Front Range. Placeholder landing page."
+    />
+    <title>Summit Roofing Co. — Roofing in the Denver Metro &amp; Front Range</title>
+    <!-- Google Fonts is the only external request; the page works without it
+         via the system-font fallbacks in styles.css. No hotlinked images. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- ── Hero: layered vector scene with slow parallax ── -->
+    <header class="hero">
+      <div class="scene-layer scene-clouds" aria-hidden="true"></div>
+      <div class="scene-layer scene-mountains" aria-hidden="true"></div>
+      <div class="scene-layer scene-forest" aria-hidden="true"></div>
+      <div class="scene-layer scene-roofs" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <p class="eyebrow">Summit Roofing Co.</p>
+        <h1>A roof that holds up to Colorado weather.</h1>
+        <p class="hero-lede">
+          Repairs, replacements, inspections, and gutters — done carefully,
+          explained plainly, and estimated in writing before any work begins.
+        </p>
+        <p class="hero-area">Serving the Denver metro &amp; Front Range</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#inquiry">Get a free inspection</a>
+          <a
+            class="btn btn-dark"
+            href="tel:5550107663"
+            aria-label="Call Summit Roofing Co. at (555) 010-ROOF"
+            >Call (555) 010-ROOF</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <!-- ── Offers, styled as clip-out coupons ── -->
+        <section aria-labelledby="offers-heading" class="section">
+          <h2 id="offers-heading">Current offers</h2>
+          <p class="section-lede">
+            Clip a coupon and mention it when you call or send the inquiry form below.
+          </p>
+          <div class="offers-grid">
+            <article class="coupon">
+              <div class="coupon-stub">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="scissors" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3" /><circle cx="6" cy="18" r="3" /><line x1="20" y1="4" x2="8.12" y2="15.88" /><line x1="14.47" y1="14.48" x2="20" y2="20" /><line x1="8.12" y1="8.12" x2="12" y2="12" /></svg>
+                <span>FREE</span>
+              </div>
+              <div class="coupon-body">
+                <h3>Free roof inspection</h3>
+                <p>No-cost, no-obligation inspection with photos of what we find — good, bad, or “you’ve got a few years left.”</p>
+                <p class="fine-print">One per household. Mention this coupon when you book.</p>
+              </div>
+            </article>
+
+            <article class="coupon">
+              <div class="coupon-stub">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="scissors" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3" /><circle cx="6" cy="18" r="3" /><line x1="20" y1="4" x2="8.12" y2="15.88" /><line x1="14.47" y1="14.48" x2="20" y2="20" /><line x1="8.12" y1="8.12" x2="12" y2="12" /></svg>
+                <span>FREE</span>
+              </div>
+              <div class="coupon-body">
+                <h3>Free written estimate</h3>
+                <p>A line-item estimate you can sit with, compare, and ask questions about. No pressure to sign on the spot.</p>
+                <p class="fine-print">Written scope and pricing, no obligation. Mention this coupon when you call.</p>
+              </div>
+            </article>
+
+            <article class="coupon">
+              <div class="coupon-stub">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="scissors" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3" /><circle cx="6" cy="18" r="3" /><line x1="20" y1="4" x2="8.12" y2="15.88" /><line x1="14.47" y1="14.48" x2="20" y2="20" /><line x1="8.12" y1="8.12" x2="12" y2="12" /></svg>
+                <span>SAVE</span>
+              </div>
+              <div class="coupon-body">
+                <h3>Seasonal tune-up</h3>
+                <p>A pre-winter or post-storm check: sealant touch-ups, exposed fasteners, gutter clearing, and minor fixes before they grow.</p>
+                <p class="fine-print">Ask about current tune-up pricing. Mention this coupon when you schedule.</p>
+              </div>
+            </article>
+
+            <article class="coupon">
+              <div class="coupon-stub">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="scissors" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3" /><circle cx="6" cy="18" r="3" /><line x1="20" y1="4" x2="8.12" y2="15.88" /><line x1="14.47" y1="14.48" x2="20" y2="20" /><line x1="8.12" y1="8.12" x2="12" y2="12" /></svg>
+                <span>PLAN</span>
+              </div>
+              <div class="coupon-body">
+                <h3>Financing available</h3>
+                <p>Ask about monthly-payment options for larger projects so a needed roof doesn’t have to wait for a perfect month.</p>
+                <p class="fine-print">On approved credit; terms vary by project. Ask for details before you decide.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <!-- ── Services over the roofers-on-site illustration background.
+           The house sits on the left of the artwork; the services stack
+           into one nested column on the right (~70% wide on desktop) so
+           the house and workers stay visible. ── -->
+      <section aria-labelledby="services-heading" class="services">
+        <img src="assets/workers.svg" alt="" aria-hidden="true" class="services-bg" />
+        <div class="services-shade" aria-hidden="true"></div>
+        <div class="services-inner">
+          <div class="services-panel">
+            <h2 id="services-heading">What we do</h2>
+            <p class="services-lede">
+              Tap a service to start an inquiry about it — or just call and describe
+              what you’re seeing. If it’s on or above the roofline, it’s worth a look.
+            </p>
+            <div class="services-grid">
+              <button type="button" class="service-card" data-service="Roof replacement" aria-label="Ask about Roof replacement">
+                <span class="service-name">Roof replacement</span>
+                <span class="service-blurb">Full tear-off and re-roof when patching no longer makes sense — shingle, metal, or tile-look options talked through before any work starts.</span>
+                <span class="service-cta">Ask about this →</span>
+              </button>
+              <button type="button" class="service-card" data-service="Roof repair / leak repair" aria-label="Ask about Roof repair / leak repair">
+                <span class="service-name">Roof repair / leak repair</span>
+                <span class="service-blurb">Tracking down the drip, not just covering it: flashing, valleys, vents, and worn shingles repaired at the source.</span>
+                <span class="service-cta">Ask about this →</span>
+              </button>
+              <button type="button" class="service-card" data-service="Roof inspection" aria-label="Ask about Roof inspection">
+                <span class="service-name">Roof inspection</span>
+                <span class="service-blurb">A walk-the-roof check of shingles, flashing, gutters, and attic signs of moisture, with photos and plain-language findings.</span>
+                <span class="service-cta">Ask about this →</span>
+              </button>
+              <button type="button" class="service-card" data-service="Gutters" aria-label="Ask about Gutters">
+                <span class="service-name">Gutters</span>
+                <span class="service-blurb">Seamless gutter replacement, downspout fixes, and guards that keep meltwater and storm runoff moving away from the house.</span>
+                <span class="service-cta">Ask about this →</span>
+              </button>
+              <button type="button" class="service-card" data-service="Storm / hail damage help" aria-label="Ask about Storm / hail damage help">
+                <span class="service-name">Storm / hail damage help</span>
+                <span class="service-blurb">After a Front Range hailstorm: damage documentation, temporary dry-in, and help understanding what your insurer is asking for.</span>
+                <span class="service-cta">Ask about this →</span>
+              </button>
+              <button type="button" class="service-card" data-service="Metal or shingle options" aria-label="Ask about Metal or shingle options">
+                <span class="service-name">Metal or shingle options</span>
+                <span class="service-blurb">Standing-seam metal, architectural shingles, and everything between — compared honestly on cost, lifespan, and snow shedding.</span>
+                <span class="service-cta">Ask about this →</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="container">
+        <!-- ── How it works ── -->
+        <section aria-labelledby="steps-heading" class="section">
+          <h2 id="steps-heading">How it works</h2>
+          <ol class="steps">
+            <li>
+              <span class="step-n" aria-hidden="true">1</span>
+              <h3>Tell us what’s going on</h3>
+              <p>Send the short form below or call. A leak, a stain on the ceiling, missing shingles — that’s enough to start.</p>
+            </li>
+            <li>
+              <span class="step-n" aria-hidden="true">2</span>
+              <h3>We look, then we talk</h3>
+              <p>Inspection first, recommendations second. You’ll see photos and hear repair-vs-replace options in plain terms.</p>
+            </li>
+            <li>
+              <span class="step-n" aria-hidden="true">3</span>
+              <h3>Written estimate, your call</h3>
+              <p>Clear scope and pricing in writing. Take your time deciding — the estimate stands while you think it over.</p>
+            </li>
+          </ol>
+        </section>
+      </div>
+
+      <!-- ── Testimonials slider (sample copy) over the mountain-and-trees
+           landscape band, full-bleed so it separates from its neighbors ── -->
+      <section aria-labelledby="testimonials-heading" class="testimonials">
+        <div class="scene-layer testimonial-clouds" aria-hidden="true"></div>
+        <div class="scene-layer testimonial-mountains" aria-hidden="true"></div>
+        <div class="scene-layer testimonial-forest" aria-hidden="true"></div>
+
+        <div class="testimonials-inner">
+          <h2 id="testimonials-heading">What neighbors say</h2>
+          <p class="testimonials-lede">
+            Sample testimonials shown as placeholders — replace these with real customer reviews.
+          </p>
+
+          <div
+            class="carousel"
+            id="testimonial-carousel"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Sample customer testimonials. Use the previous and next buttons, or arrow keys, to browse."
+            tabindex="0"
+          >
+            <div class="carousel-viewport">
+              <div class="carousel-track" id="testimonial-track">
+                <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                  <div class="slide-meta">
+                    <span class="stars" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg>
+                    </span>
+                    <span class="sample-badge">Sample</span>
+                  </div>
+                  <blockquote>“They found the leak two other companies missed, showed me photos of exactly what was wrong, and fixed it the same week. No upsell, no drama.”</blockquote>
+                  <figcaption><strong>Sarah M.</strong> · Leak repair</figcaption>
+                </figure>
+
+                <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true">
+                  <div class="slide-meta">
+                    <span class="stars" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg>
+                    </span>
+                    <span class="sample-badge">Sample</span>
+                  </div>
+                  <blockquote>“The written estimate matched the final bill to the dollar. The crew was tidy, finished on schedule, and the new shingles look great.”</blockquote>
+                  <figcaption><strong>Dan R.</strong> · Roof replacement</figcaption>
+                </figure>
+
+                <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true">
+                  <div class="slide-meta">
+                    <span class="stars" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z" /></svg>
+                    </span>
+                    <span class="sample-badge">Sample</span>
+                  </div>
+                  <blockquote>“After the hailstorm they documented everything for our insurer and kept us in the loop the whole way. I’d call them again in a heartbeat.”</blockquote>
+                  <figcaption><strong>Priya K.</strong> · Storm damage help</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <p class="sr-only" aria-live="polite" id="testimonial-status"></p>
+
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" id="testimonial-prev" aria-label="Previous testimonial">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
+              </button>
+              <div class="carousel-dots" id="testimonial-dots"></div>
+              <button type="button" class="carousel-btn" id="testimonial-next" aria-label="Next testimonial">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="container">
+        <!-- ── Inquiry form.
+             Static-export note: there is no backend here, so this form cannot
+             save submissions to the Muse backend. script.js validates the
+             input, shows a confirmation, and prepares a mailto: draft. ── -->
+        <section aria-labelledby="inquiry-heading" class="inquiry" id="inquiry">
+          <div class="inquiry-panel">
+            <h2 id="inquiry-heading">Request an inspection or estimate</h2>
+            <p class="inquiry-lede">
+              Tell us a little about the roof and how to reach you. Prefer to talk?
+              Call <a href="tel:5550107663" aria-label="Call (555) 010-ROOF">(555) 010-ROOF</a>.
+            </p>
+
+            <div class="confirmation" id="inquiry-confirmation" role="status" hidden>
+              <p class="confirmation-title" id="confirmation-title" tabindex="-1"></p>
+              <p id="confirmation-body"></p>
+              <div class="confirmation-actions">
+                <a class="btn btn-accent" id="confirmation-mailto" href="mailto:">Open email draft</a>
+                <button type="button" class="btn btn-cream" id="confirmation-again">Send another inquiry</button>
+              </div>
+            </div>
+
+            <form id="inquiry-form" novalidate>
+              <div class="field">
+                <label for="inq-name">Your name</label>
+                <input id="inq-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Jordan Miller" />
+              </div>
+              <div class="field">
+                <label for="inq-contact">Phone or email</label>
+                <input id="inq-contact" name="contact" type="text" autocomplete="tel" maxlength="120" placeholder="(303) 555-0142 or you@email.com" />
+              </div>
+              <div class="field field-wide">
+                <label for="inq-service">Service needed</label>
+                <select id="inq-service" name="service">
+                  <option value="Roof replacement">Roof replacement</option>
+                  <option value="Roof repair / leak repair">Roof repair / leak repair</option>
+                  <option value="Roof inspection" selected>Roof inspection</option>
+                  <option value="Gutters">Gutters</option>
+                  <option value="Storm / hail damage help">Storm / hail damage help</option>
+                  <option value="Metal or shingle options">Metal or shingle options</option>
+                  <option value="Something else">Something else</option>
+                </select>
+              </div>
+              <div class="field field-wide">
+                <label for="inq-message">What’s going on with the roof? <span class="optional">(optional)</span></label>
+                <textarea id="inq-message" name="message" rows="4" maxlength="2000" placeholder="e.g. Water stain spreading on the upstairs ceiling since the last hailstorm; shingles look curled on the south side."></textarea>
+              </div>
+              <p class="form-error" id="form-error" role="alert" hidden></p>
+              <div class="field-wide">
+                <button type="submit" class="btn btn-accent btn-submit">Send inquiry</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <footer>
+          <p class="footer-name">Summit Roofing Co.</p>
+          <p>
+            Serving the Denver metro &amp; Front Range ·
+            <a href="tel:5550107663" aria-label="Call (555) 010-ROOF">(555) 010-ROOF</a>
+          </p>
+          <p class="footer-services">
+            Roof replacement · repair &amp; leak repair · inspections · gutters ·
+            storm and hail damage help · metal and shingle options.
+          </p>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
